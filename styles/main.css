@@ -1,0 +1,19 @@
+.products .card-img-top {
+  width: 150px;
+  align-self: center;
+  padding: 1rem;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+footer {
+  background-color: #10181e;
+  padding: 3rem;
+  display: flex;
+  justify-content: flex-start;
+}/*# sourceMappingURL=main.css.map */

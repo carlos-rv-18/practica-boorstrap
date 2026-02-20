@@ -1,0 +1,9 @@
+.products {
+    & .card {
+        &-img-top{
+            width: 150px;
+            align-self: center;
+            padding: 1rem;
+        }
+    }
+}
